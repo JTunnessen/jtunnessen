@@ -1,7 +1,6 @@
 ## Jim Tunnessen
 
-Founder & CEO, [GOVERNBOX.ai](https://governbox.ai) · Founder & Principal Researcher,
-[Gradient Descent LLC](https://gradientdescent.biz)
+Founder & CEO, [GOVERNBOX.ai](https://governbox.ai)
 
 Former two-time federal CIO and Chief AI Officer. 25+ years of federal service — 14 in
 uniform, 15 as a federal civilian across five agencies. D.Eng. candidate in AI/ML at
