@@ -20,6 +20,6 @@ I work on the gap between AI governance on paper and AI governance that survives
 - **[Tsunami Prediction System](https://github.com/jtunnessen/tsunami-prediction-system)** —
   end-to-end applied ML: tuned classifier, Flask interface, Azure deployment.
 
-**Writing** — [Lab Notes](https://notes.gradientdescent.biz) · [Forbes Technology Council](https://www.forbes.com/sites/forbestechcouncil/)
+**Writing** — [Lab Notes](https://notes.governbox.ai) · [Forbes Technology Council](https://www.forbes.com/sites/forbestechcouncil/)
 
 `Python` · `PyTorch` · `LangGraph` · `scikit-learn` · `Azure` · `GCP`
